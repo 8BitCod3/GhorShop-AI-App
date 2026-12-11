@@ -1,0 +1,8 @@
+{
+  "name": "GhorShop AI",
+  "description": "Controlled commerce operations for Bangladeshi home-based social sellers across Facebook, Messenger, WhatsApp and Live selling.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
